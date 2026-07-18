@@ -1,0 +1,142 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  theme: {
+    extend: {
+      colors: {
+        background: "#12121f",
+        "on-background": "#e3e0f4",
+        surface: "#12121f",
+        "surface-dim": "#12121f",
+        "surface-bright": "#383847",
+        "surface-container-lowest": "#0d0d1a",
+        "surface-container-low": "#1a1a28",
+        "surface-container": "#1e1e2c",
+        "surface-container-high": "#292937",
+        "surface-container-highest": "#343342",
+        "surface-variant": "#343342",
+        "surface-card": "#12121f",
+        "on-surface": "#e3e0f4",
+        "on-surface-variant": "#ccc3d9",
+        "inverse-surface": "#e3e0f4",
+        "inverse-on-surface": "#2f2f3d",
+        outline: "#958da2",
+        "outline-variant": "#4a4456",
+        "border-subtle": "#1e1e35",
+        "surface-tint": "#d2bbff",
+        primary: "#d2bbff",
+        "on-primary": "#3e008e",
+        "primary-container": "#7b2ff7",
+        "on-primary-container": "#ebddff",
+        "inverse-primary": "#7423f0",
+        "primary-fixed": "#eaddff",
+        "primary-fixed-dim": "#d2bbff",
+        "on-primary-fixed": "#25005a",
+        "on-primary-fixed-variant": "#5900c6",
+        secondary: "#ffaed9",
+        "on-secondary": "#610046",
+        "secondary-container": "#8d0067",
+        "on-secondary-container": "#ff97d1",
+        "secondary-fixed": "#ffd8ea",
+        "secondary-fixed-dim": "#ffaed9",
+        "on-secondary-fixed": "#3c002a",
+        "on-secondary-fixed-variant": "#890064",
+        tertiary: "#ffb68e",
+        "on-tertiary": "#532200",
+        "tertiary-container": "#a64a00",
+        "on-tertiary-container": "#ffdccb",
+        "tertiary-fixed": "#ffdbca",
+        "tertiary-fixed-dim": "#ffb68e",
+        "on-tertiary-fixed": "#331200",
+        "on-tertiary-fixed-variant": "#763300",
+        error: "#ffb4ab",
+        "on-error": "#690005",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "text-primary": "#ffffff",
+        "text-muted": "#6b6b80",
+        "gradient-violet": "#7b2ff7",
+        "gradient-magenta": "#c850ff",
+        "gradient-pink": "#ff6ec7",
+      },
+      borderRadius: {
+        sm: "0.25rem",
+        DEFAULT: "0.5rem",
+        md: "0.75rem",
+        lg: "1rem",
+        xl: "1.5rem",
+        card: "20px",
+        full: "9999px",
+      },
+      spacing: {
+        gutter: "16px",
+        "gutter-tablet": "20px",
+        "container-padding": "24px",
+        "card-padding": "32px",
+        "section-gap": "80px",
+        "section-gap-mobile": "48px",
+      },
+      maxWidth: {
+        content: "1280px",
+      },
+      fontFamily: {
+        display: ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
+        body: ["var(--font-body)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "headline-h1": ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "headline-h1-mobile": [
+          "var(--font-display)",
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif",
+        ],
+        "headline-h2": ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "headline-h3": ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "body-lg": ["var(--font-body)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "body-md": ["var(--font-body)", "ui-sans-serif", "system-ui", "sans-serif"],
+        "label-caps": ["var(--font-display)", "ui-sans-serif", "system-ui", "sans-serif"],
+      },
+      fontSize: {
+        "headline-h1": [
+          "64px",
+          { lineHeight: "1.1", letterSpacing: "-2.5px", fontWeight: "800" },
+        ],
+        "headline-h1-mobile": [
+          "40px",
+          { lineHeight: "1.1", letterSpacing: "-1.5px", fontWeight: "800" },
+        ],
+        "headline-h2": [
+          "48px",
+          { lineHeight: "1.2", letterSpacing: "-1px", fontWeight: "700" },
+        ],
+        "headline-h3": [
+          "32px",
+          { lineHeight: "1.3", letterSpacing: "-0.5px", fontWeight: "600" },
+        ],
+        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+        "label-caps": [
+          "12px",
+          { lineHeight: "1", letterSpacing: "1px", fontWeight: "700" },
+        ],
+      },
+      backgroundImage: {
+        "main-gradient":
+          "linear-gradient(to right, var(--gradient-violet), var(--gradient-magenta), var(--gradient-pink))",
+        "divider-fade":
+          "radial-gradient(circle, var(--border-subtle) 0%, transparent 100%)",
+        "hero-glow":
+          "radial-gradient(circle, rgba(123, 47, 247, 0.15) 0%, transparent 70%)",
+        "footer-glow":
+          "radial-gradient(circle, rgba(255, 110, 199, 0.1) 0%, transparent 70%)",
+      },
+      borderWidth: {
+        hairline: "0.5px",
+      },
+      backdropBlur: {
+        nav: "12px",
+      },
+    },
+  },
+};
+
+export default config;

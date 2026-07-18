@@ -1,0 +1,10 @@
+<svg width="210" height="32" viewBox="0 0 210 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="24" fill="white" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5">venturas</text>
+  <defs>
+    <linearGradient id="logoGradient" x1="155" y1="4" x2="208" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B2FF7"/>
+      <stop offset="1" stop-color="#FF6EC7"/>
+    </linearGradient>
+  </defs>
+  <text x="148" y="24" fill="url(#logoGradient)" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5">.uy</text>
+</svg>
