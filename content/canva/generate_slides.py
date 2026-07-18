@@ -205,13 +205,25 @@ def generate_from_csv(csv_path: Path, out_subdir: str) -> list[Path]:
 
 
 def main() -> None:
-    carousels = [
+    pieces = [
         ("carrusel-01-7-senales.csv", "carrusel-01-7-senales"),
         ("carrusel-02-analisis-a-medida.csv", "carrusel-02-analisis-a-medida"),
         ("carrusel-03-gastronomia.csv", "carrusel-03-gastronomia"),
         ("carrusel-04-retail-pos.csv", "carrusel-04-retail-pos"),
+        ("carrusel-05-antes-despues.csv", "carrusel-05-antes-despues"),
+        ("carrusel-06-integraciones.csv", "carrusel-06-integraciones"),
+        ("carrusel-07-ia-sin-humo.csv", "carrusel-07-ia-sin-humo"),
+        ("carrusel-08-proceso.csv", "carrusel-08-proceso"),
+        ("carrusel-09-portfolio-gastro.csv", "carrusel-09-portfolio-gastro"),
+        ("caso-vesta.csv", "caso-vesta"),
+        ("caso-smashed-burgers.csv", "caso-smashed-burgers"),
+        ("caso-casa-miguel.csv", "caso-casa-miguel"),
+        ("post-01-oferta-analisis.csv", "post-01-oferta-analisis"),
+        ("post-02-software-correcto.csv", "post-02-software-correcto"),
+        ("post-05-sin-brief.csv", "post-05-sin-brief"),
+        ("post-06-que-no-construir.csv", "post-06-que-no-construir"),
     ]
-    for csv_name, folder in carousels:
+    for csv_name, folder in pieces:
         csv_path = CSV_DIR / csv_name
         if not csv_path.exists():
             print(f"skip missing {csv_path}")

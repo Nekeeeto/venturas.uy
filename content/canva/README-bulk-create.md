@@ -12,6 +12,18 @@ content/exports/
   carrusel-02-analisis-a-medida/  (7 PNG)
   carrusel-03-gastronomia/        (7 PNG)
   carrusel-04-retail-pos/         (7 PNG)
+  carrusel-05-antes-despues/      (8 PNG)
+  carrusel-06-integraciones/      (6 PNG)
+  carrusel-07-ia-sin-humo/        (7 PNG)
+  carrusel-08-proceso/            (6 PNG)
+  carrusel-09-portfolio-gastro/   (6 PNG)
+  caso-vesta/                     (8 PNG)
+  caso-smashed-burgers/           (8 PNG)
+  caso-casa-miguel/               (6 PNG)
+  post-01-oferta-analisis/        (1 PNG)
+  post-02-software-correcto/      (1 PNG)
+  post-05-sin-brief/              (1 PNG)
+  post-06-que-no-construir/       (1 PNG)
 ```
 
 Regenerar:
@@ -19,20 +31,28 @@ Regenerar:
 python3 content/canva/generate_slides.py
 ```
 
-Captions: `carrusel-0X-caption.txt` en esta carpeta.
+Captions: `*-caption.txt` en esta carpeta.
 
 ## Archivos CSV (Bulk Create en Canva)
 
 | Archivo | Uso |
 |---------|-----|
-| `carrusel-01-7-senales.csv` | 8 slides → Bulk Create |
-| `carrusel-01-caption.txt` | Caption carrusel 1 |
-| `carrusel-02-analisis-a-medida.csv` | 7 slides → Bulk Create |
-| `carrusel-02-caption.txt` | Caption carrusel 2 |
-| `carrusel-03-gastronomia.csv` | 7 slides → Bulk Create |
-| `carrusel-03-caption.txt` | Caption carrusel 3 |
-| `carrusel-04-retail-pos.csv` | 7 slides → Bulk Create |
-| `carrusel-04-caption.txt` | Caption carrusel 4 |
+| `carrusel-01-7-senales.csv` | 8 slides |
+| `carrusel-02-analisis-a-medida.csv` | 7 slides |
+| `carrusel-03-gastronomia.csv` | 7 slides |
+| `carrusel-04-retail-pos.csv` | 7 slides |
+| `carrusel-05-antes-despues.csv` | 8 slides |
+| `carrusel-06-integraciones.csv` | 6 slides |
+| `carrusel-07-ia-sin-humo.csv` | 7 slides |
+| `carrusel-08-proceso.csv` | 6 slides |
+| `carrusel-09-portfolio-gastro.csv` | Portfolio gastro |
+| `caso-vesta.csv` | Caso Vesta |
+| `caso-smashed-burgers.csv` | Caso Smashed |
+| `caso-casa-miguel.csv` | Caso Casa Miguel |
+| `post-01-oferta-analisis.csv` | Post oferta |
+| `post-02-software-correcto.csv` | Post dolor |
+| `post-05-sin-brief.csv` | Post objeción |
+| `post-06-que-no-construir.csv` | Post objeción |
 
 ## Setup de la plantilla (una sola vez)
 

@@ -386,42 +386,63 @@ escribime: hola@venturas.uy
 
 ## 3. Casos (prueba social — usar en feed + highlight)
 
-> Cada caso: problema → qué se construyó → resultado tangible.  
-> Si aún no hay métricas públicas, usar resultados operativos honestos (no inventar %).
+> Cada caso: problema → qué se construyó → resultado operativo.  
+> Sin inventar %. Preferir claridad operativa.
 
-### Caso A — Casa Miguel (gastronomía)
-**Pieza carrusel o post:**
+### Caso A — Vesta (producto gastronomía)
+**Qué es:** Sistema operativo del local — mostrador, cocina, stock y dirección en tiempo real.  
+**Ángulo:** No es un POS con extras; coordina sectores.
 
-| Slide / bloque | Texto |
-|----------------|-------|
+| Bloque | Texto |
+|--------|-------|
+| Problema | Gritos, WhatsApp y papel entre mostrador y cocina; el dueño se entera tarde |
+| Qué hicimos | Flujo vivo pedido → cocina → entrega → caja; KDS por estaciones; módulos a medida |
+| Resultado | Menos fricción entre sectores · visibilidad para dirección |
+| CTA | ¿Tu local necesita algo así? Pedí análisis |
+
+**Piezas:** `caso-vesta.csv` · `caso-vesta-caption.txt`
+
+### Caso B — Smashed Burgers (cliente · Maldonado)
+**Qué es:** App a medida para hamburguesería smash.  
+**Ángulo:** Estaciones reales (plancha / armado / freidora) + branding propio.
+
+| Bloque | Texto |
+|--------|-------|
+| Problema | Plancha, armado, freidora y caja al mismo ritmo; salón + delivery + takeaway |
+| Qué hicimos | Mostrador + KDS por estación + caja + stock + delivery + IA del día |
+| Resultado | Un solo flujo pensado para smash — no genérico |
+| CTA | ¿Tu local es distinto? Lo diseñamos a medida |
+
+**Piezas:** `caso-smashed-burgers.csv` · `caso-smashed-burgers-caption.txt`
+
+### Caso C — Casa Miguel (gastronomía)
+| Bloque | Texto |
+|--------|-------|
 | Problema | Pedidos, cocina y caja desconectados |
 | Qué hicimos | Sistema de pedidos + cocina + POS |
-| Resultado | Un solo flujo operativo · menos fricción entre salón y cocina |
-| CTA | ¿Tu local es distinto? Lo diseñamos a medida · pedí análisis |
+| Resultado | Un solo flujo operativo · menos fricción salón/cocina |
+| CTA | ¿Tu local es distinto? Pedí análisis |
 
-**Caption corto:**
-```
-Casa Miguel: pedidos, cocina y punto de venta en un sistema pensado para el local — no al revés.
+**Piezas:** `caso-casa-miguel.csv` · `caso-casa-miguel-caption.txt`
 
-¿Querés algo parecido (o totalmente distinto)?
-Análisis a medida → diagnóstico en 24 hs.
-```
-
-### Caso B — PYRO (datos + IA)
+### Caso D — PYRO (datos + IA)
 | Bloque | Texto |
 |--------|-------|
 | Problema | Métricas lentas / reportes manuales / poca reacción a tiempo |
 | Qué hicimos | Dashboard en tiempo real + alertas + reportes con IA |
-| Resultado | Visibilidad al momento · decisiones con datos, no con intuición |
+| Resultado | Visibilidad al momento · decisiones con datos |
 | CTA | Si tus números llegan tarde, hablemos |
 
-### Caso C — POS
+### Caso E — POS
 | Bloque | Texto |
 |--------|-------|
 | Problema | Venta, stock y facturación en islas |
 | Qué hicimos | POS + inventario + facturación electrónica + reportes |
 | Resultado | Control al vender · menos “a ojo” |
 | CTA | Análisis a medida para tu comercio |
+
+### Carrusel portfolio gastronomía
+**Piezas:** `carrusel-09-portfolio-gastro.csv` — Vesta + Smashed + Casa Miguel en una sola pieza.
 
 ---
 
@@ -442,10 +463,12 @@ Portadas: una palabra · fondo oscuro · acento violeta/magenta.
 | # | Contenido |
 |---|-----------|
 | 1 | Trabajos reales |
-| 2 | Casa Miguel — pedidos + cocina + POS |
-| 3 | PYRO — métricas en tiempo real + IA |
-| 4 | POS — stock + facturación + reportes |
-| 5 | ¿Tu caso es otro? Perfecto. A medida. |
+| 2 | Vesta — sistema operativo del local |
+| 3 | Smashed Burgers — KDS + caja + delivery (Maldonado) |
+| 4 | Casa Miguel — pedidos + cocina + POS |
+| 5 | PYRO — métricas en tiempo real + IA |
+| 6 | POS — stock + facturación + reportes |
+| 7 | ¿Tu caso es otro? Perfecto. A medida. |
 
 ### `Señales`
 | # | Contenido |
