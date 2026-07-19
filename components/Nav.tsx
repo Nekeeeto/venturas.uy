@@ -146,15 +146,23 @@ export function Nav() {
             ))}
           </nav>
 
-          <a
-            href="https://wa.me/59895739105"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold leading-none text-white bg-gradient-to-r from-[#7B2FF7] to-[#FF6EC7]"
-          >
-            <WhatsAppIcon />
-            Hablemos
-          </a>
+          <div className="flex items-center gap-4">
+            <Link
+              href="/auth/login"
+              className="text-sm font-medium text-white/50 hover:text-white/80 transition-colors duration-200 whitespace-nowrap"
+            >
+              Acceso clientes
+            </Link>
+            <a
+              href="https://wa.me/59895739105"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold leading-none text-white bg-gradient-to-r from-[#7B2FF7] to-[#FF6EC7]"
+            >
+              <WhatsAppIcon />
+              Hablemos
+            </a>
+          </div>
         </div>
       </header>
 
@@ -219,6 +227,14 @@ export function Nav() {
                   )}
                 </button>
               ))}
+
+              <Link
+                href="/auth/login"
+                onClick={() => setOpen(false)}
+                className="text-sm font-medium text-white/50 hover:text-white/80 transition-colors duration-200"
+              >
+                Acceso clientes
+              </Link>
 
               <a
                 href="https://wa.me/59895739105"

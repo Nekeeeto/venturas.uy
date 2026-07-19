@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const links = [
   { label: "Instagram", href: "#" },
@@ -20,7 +21,7 @@ export function Footer() {
           />
         </div>
 
-        <nav className="flex gap-8">
+        <nav className="flex flex-wrap items-center justify-center gap-8">
           {links.map(({ label, href }) => (
             <a
               key={label}
@@ -30,6 +31,12 @@ export function Footer() {
               {label}
             </a>
           ))}
+          <Link
+            href="/auth/login"
+            className="font-[var(--font-display)] text-[12px] font-bold tracking-[1px] uppercase text-[var(--text-muted)] hover:text-[var(--gradient-pink)] transition-colors duration-200"
+          >
+            Ya sos cliente? Entrar al portal
+          </Link>
         </nav>
 
         <p className="font-[var(--font-display)] text-[10px] font-bold tracking-[1px] uppercase text-[var(--text-muted)]">
