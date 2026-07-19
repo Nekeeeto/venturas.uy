@@ -32,8 +32,8 @@ const projects = [
     id: "casa-miguel",
     name: "Casa Miguel",
     description:
-      "Sistema de gestión de pedidos, cocina y punto de venta para restaurante.",
-    tags: ["POS", "Cocina"],
+      "E-commerce a medida para comercio de golosinas, cotillón, pirotecnia y más. Catálogo amplio, combos y envíos en el día — casamiguel.uy.",
+    tags: ["E-commerce", "Retail", "Web"],
     accentColor: "var(--gradient-magenta)",
     featured: false,
   },

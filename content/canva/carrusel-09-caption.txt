@@ -3,7 +3,6 @@ Construimos la operación digital de cada local.
 
 Vesta — sistema operativo del local
 Smashed Burgers — hamburguesería en Maldonado
-Casa Miguel — pedidos, cocina y POS
 
 Misma filosofía: a medida · en tiempo real · sin humo.
 

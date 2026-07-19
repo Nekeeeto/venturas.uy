@@ -4,7 +4,7 @@ Es un sistema faltante.
 Unificamos pedidos, cocina, caja y stock
 en un flujo que tu equipo puede sostener.
 
-Lo hicimos en Vesta, Smashed Burgers y Casa Miguel.
+Lo hicimos en Vesta y Smashed Burgers.
 ¿Tu local es el siguiente?
 
 Arrancá con un análisis a medida de tu operación.
