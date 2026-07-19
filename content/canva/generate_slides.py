@@ -97,28 +97,37 @@ def draw_rounded_rect(
 
 def render_slide(row: dict[str, str], index: int, total: int) -> Image.Image:
     img = Image.new("RGB", (W, H), BG)
-    draw_orb(img, 900, 180, 280, VIOLET, 70)
-    draw_orb(img, 160, 1180, 320, PINK, 55)
+    draw_orb(img, 920, 160, 340, VIOLET, 95)
+    draw_orb(img, 140, 1220, 380, PINK, 75)
+    draw_orb(img, 700, 900, 220, VIOLET, 40)
 
+    # soft bottom vignette for presence
+    rgba = img.convert("RGBA")
+    bottom = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(bottom)
+    for i in range(320):
+        y = H - 320 + i
+        alpha = int(130 * (i / 319))
+        bd.line((0, y, W, y), fill=(6, 6, 14, alpha))
+    img = Image.alpha_composite(rgba, bottom).convert("RGB")
     draw = ImageDraw.Draw(img)
 
     # top accent line
-    draw_gradient_bar(draw, 72, 0, W - 144, 6)
+    draw_gradient_bar(draw, 72, 0, W - 144, 8)
 
     # logo
     if LOGO.exists():
         logo = Image.open(LOGO).convert("RGBA")
-        logo_h = 48
+        logo_h = 52
         ratio = logo_h / logo.height
         logo = logo.resize((int(logo.width * ratio), logo_h), Image.Resampling.LANCZOS)
-        # brighten a bit for dark bg if needed
-        img.paste(logo, (72, 56), logo)
+        img.paste(logo, (72, 52), logo)
 
     # slide counter
     counter_font = load_font(22, 600)
     counter = f"{index}/{total}"
     cw = draw.textlength(counter, font=counter_font)
-    draw.text((W - 72 - cw, 68), counter, font=counter_font, fill=MUTED)
+    draw.text((W - 72 - cw, 64), counter, font=counter_font, fill=MUTED)
 
     eyebrow = (row.get("eyebrow") or "").strip()
     title = (row.get("title") or "").strip()
@@ -126,34 +135,36 @@ def render_slide(row: dict[str, str], index: int, total: int) -> Image.Image:
     cta = (row.get("cta") or "").strip()
     footer = (row.get("footer") or "venturas.uy").strip()
 
-    # Measure block first, then vertically center in the safe area
-    title_font = load_font(72 if len(title) < 42 else 60, 800)
-    body_font = load_font(36, 500)
-    eyebrow_font = load_font(28, 700)
+    # Larger type for more presence
+    title_font = load_font(78 if len(title) < 36 else (68 if len(title) < 52 else 56), 800)
+    body_font = load_font(38, 500)
+    eyebrow_font = load_font(30, 700)
     title_lines = wrap_text(draw, title, title_font, W - 144)
     body_lines = wrap_text(draw, body, body_font, W - 144) if body else []
 
     block_h = 0
     if eyebrow:
-        block_h += 70 + 4 + 60
-    block_h += len(title_lines) * int(title_font.size * 1.2)
+        block_h += 70 + 4 + 48
+    block_h += len(title_lines) * int(title_font.size * 1.18)
     if body_lines:
-        block_h += 36 + len(body_lines) * int(body_font.size * 1.35)
+        block_h += 40 + len(body_lines) * int(body_font.size * 1.35)
     if cta:
-        block_h += 80
+        block_h += 110
 
-    safe_top, safe_bottom = 200, H - 260
-    y = max(safe_top, safe_top + ((safe_bottom - safe_top) - block_h) // 2)
+    # Bias slightly above center so short slides don't feel empty at the top
+    safe_top, safe_bottom = 210, H - 240
+    available = safe_bottom - safe_top
+    y = safe_top + max(40, int((available - block_h) * 0.32))
 
     if eyebrow:
         draw.text((72, y), eyebrow.upper(), font=eyebrow_font, fill=PINK)
-        y += 70
-        draw_gradient_bar(draw, 72, y, 120, 4)
-        y += 60
+        y += 64
+        draw_gradient_bar(draw, 72, y, 140, 5)
+        y += 48
 
     for line in title_lines:
         draw.text((72, y), line, font=title_font, fill=WHITE)
-        y += int(title_font.size * 1.2)
+        y += int(title_font.size * 1.18)
 
     if body_lines:
         y += 36
@@ -162,25 +173,25 @@ def render_slide(row: dict[str, str], index: int, total: int) -> Image.Image:
             y += int(body_font.size * 1.35)
 
     if cta:
-        btn_font = load_font(28, 700)
-        pad_x, pad_y = 36, 22
+        btn_font = load_font(30, 700)
+        pad_x, pad_y = 40, 24
         tw = draw.textlength(cta, font=btn_font)
-        bw, bh = int(tw + pad_x * 2), 28 + pad_y * 2
-        bx, by = 72, y + 48
+        bw, bh = int(tw + pad_x * 2), 32 + pad_y * 2
+        bx, by = 72, min(y + 56, H - 220)
         draw_rounded_rect(draw, (bx, by, bx + bw, by + bh), 999, VIOLET)
-        draw_gradient_bar(draw, bx, by, bw, 4)
+        draw_gradient_bar(draw, bx, by, bw, 5)
         draw.text((bx + pad_x, by + pad_y - 2), cta, font=btn_font, fill=WHITE)
 
     # footer
     footer_font = load_font(24, 600)
-    draw.text((72, H - 90), footer, font=footer_font, fill=MUTED)
+    draw.text((72, H - 96), footer, font=footer_font, fill=MUTED)
 
     # bottom dots
-    dots_y = H - 48
+    dots_y = H - 52
     for i in range(total):
-        dx = 72 + i * 22
+        dx = 72 + i * 24
         color = PINK if i + 1 == index else (60, 60, 80)
-        r = 5 if i + 1 == index else 4
+        r = 6 if i + 1 == index else 4
         draw.ellipse((dx - r, dots_y - r, dx + r, dots_y + r), fill=color)
 
     return img
@@ -218,6 +229,8 @@ def main() -> None:
         ("caso-vesta.csv", "caso-vesta"),
         ("caso-smashed-burgers.csv", "caso-smashed-burgers"),
         ("caso-casa-miguel.csv", "caso-casa-miguel"),
+        ("caso-pyro.csv", "caso-pyro"),
+        ("caso-pos.csv", "caso-pos"),
         ("post-01-oferta-analisis.csv", "post-01-oferta-analisis"),
         ("post-02-software-correcto.csv", "post-02-software-correcto"),
         ("post-05-sin-brief.csv", "post-05-sin-brief"),

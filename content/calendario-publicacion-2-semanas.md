@@ -101,8 +101,8 @@ Rotación sugerida:
 - Carrusel retail POS (`carrusel-04`)
 - Antes/después (`carrusel-05`)
 - Post software correcto (`post-02`)
+- Casos PYRO + POS (`caso-pyro/` · `caso-pos/`)
 - Completar highlights restantes (Servicios, Proceso)
-- Casos PYRO + POS (cuando los generemos)
 
 ---
 

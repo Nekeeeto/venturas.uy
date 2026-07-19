@@ -20,6 +20,8 @@ content/exports/
   caso-vesta/                     (8 PNG)
   caso-smashed-burgers/           (8 PNG)
   caso-casa-miguel/               (6 PNG)
+  caso-pyro/                      (7 PNG)
+  caso-pos/                       (7 PNG)
   post-01-oferta-analisis/        (1 PNG)
   post-02-software-correcto/      (1 PNG)
   post-05-sin-brief/              (1 PNG)
@@ -49,6 +51,8 @@ Captions: `*-caption.txt` en esta carpeta.
 | `caso-vesta.csv` | Caso Vesta |
 | `caso-smashed-burgers.csv` | Caso Smashed |
 | `caso-casa-miguel.csv` | Caso Casa Miguel |
+| `caso-pyro.csv` | Caso PYRO |
+| `caso-pos.csv` | Caso POS |
 | `post-01-oferta-analisis.csv` | Post oferta |
 | `post-02-software-correcto.csv` | Post dolor |
 | `post-05-sin-brief.csv` | Post objeción |
