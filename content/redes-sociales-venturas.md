@@ -436,6 +436,8 @@ escribime: hola@venturas.uy
 | Resultado | Visibilidad al momento · decisiones con datos |
 | CTA | Si tus números llegan tarde, hablemos |
 
+**Piezas:** `caso-pyro.csv` · `caso-pyro-caption.txt`
+
 ### Caso E — POS
 | Bloque | Texto |
 |--------|-------|
@@ -443,6 +445,8 @@ escribime: hola@venturas.uy
 | Qué hicimos | POS + inventario + facturación electrónica + reportes |
 | Resultado | Control al vender · menos “a ojo” |
 | CTA | Análisis a medida para tu comercio |
+
+**Piezas:** `caso-pos.csv` · `caso-pos-caption.txt`
 
 ### Carrusel portfolio gastronomía
 **Piezas:** `carrusel-09-portfolio-gastro.csv` — Vesta + Smashed Burgers.
