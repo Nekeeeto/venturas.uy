@@ -105,7 +105,7 @@ Escribí “análisis” por WhatsApp.
 | 2 | Si viven en chats distintos, el error es parte del menú. |
 | 3 | Pedido que no llega a cocina. Mesa que espera. Stock que miente. |
 | 4 | Un sistema a medida une el flujo: pedido → cocina → caja → inventario. |
-| 5 | Como en Casa Miguel: gestión de pedidos, cocina y POS en un solo lugar. |
+| 5 | Como en Vesta y Smashed: mostrador, cocina y POS en un solo flujo. |
 | 6 | ¿Tu local opera distinto? Perfecto. Lo diseñamos a tu medida. |
 | 7 | Pedí tu análisis a medida · diagnóstico en 24 hs |
 
@@ -415,13 +415,16 @@ escribime: hola@venturas.uy
 
 **Piezas:** `caso-smashed-burgers.csv` · `caso-smashed-burgers-caption.txt`
 
-### Caso C — Casa Miguel (gastronomía)
+### Caso C — Casa Miguel (retail / e-commerce)
+**Qué es:** Comercio de golosinas, cotillón, pirotecnia y más · tienda online a medida.  
+**Sitio:** [casamiguel.uy](https://casamiguel.uy)
+
 | Bloque | Texto |
 |--------|-------|
-| Problema | Pedidos, cocina y caja desconectados |
-| Qué hicimos | Sistema de pedidos + cocina + POS |
-| Resultado | Un solo flujo operativo · menos fricción salón/cocina |
-| CTA | ¿Tu local es distinto? Pedí análisis |
+| Problema | Catálogo amplio de productos varios; necesidad de vender online con envíos |
+| Qué hicimos | E-commerce a medida: categorías, combos, pedidos y envíos en el día |
+| Resultado | El local también vende en la web, sin plantilla genérica |
+| CTA | ¿Tu comercio es distinto? Pedí análisis |
 
 **Piezas:** `caso-casa-miguel.csv` · `caso-casa-miguel-caption.txt`
 
@@ -442,7 +445,7 @@ escribime: hola@venturas.uy
 | CTA | Análisis a medida para tu comercio |
 
 ### Carrusel portfolio gastronomía
-**Piezas:** `carrusel-09-portfolio-gastro.csv` — Vesta + Smashed + Casa Miguel en una sola pieza.
+**Piezas:** `carrusel-09-portfolio-gastro.csv` — Vesta + Smashed Burgers.
 
 ---
 
@@ -465,7 +468,7 @@ Portadas: una palabra · fondo oscuro · acento violeta/magenta.
 | 1 | Trabajos reales |
 | 2 | Vesta — sistema operativo del local |
 | 3 | Smashed Burgers — KDS + caja + delivery (Maldonado) |
-| 4 | Casa Miguel — pedidos + cocina + POS |
+| 4 | Casa Miguel — e-commerce golosinas/cotillón/pirotecnia |
 | 5 | PYRO — métricas en tiempo real + IA |
 | 6 | POS — stock + facturación + reportes |
 | 7 | ¿Tu caso es otro? Perfecto. A medida. |
