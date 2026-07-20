@@ -29,6 +29,15 @@ const projects = [
     featured: false,
   },
   {
+    id: "nami-sushi",
+    name: "Nami Sushi",
+    description:
+      "Sistema a medida para casa de sushi: salón, barra, cocina caliente, stock perecedero y delivery en un solo flujo.",
+    tags: ["Gastronomía", "KDS", "POS"],
+    accentColor: "var(--gradient-violet)",
+    featured: false,
+  },
+  {
     id: "casa-miguel",
     name: "Casa Miguel",
     description:
